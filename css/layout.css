@@ -1,0 +1,322 @@
+/* ==========================
+   HEADER LAYOUT
+========================== */
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+.header__nav{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+    gap:3rem;
+
+    align-items:center;
+
+}
+
+.hero__content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.hero__image{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero__image img{
+
+    width:350px;
+
+    border-radius:20px;
+
+}
+
+/* ==========================
+   ABOUT
+========================== */
+
+.about{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+/* ==========================
+   CSS GRID
+========================== */
+
+.portfolio-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+    auto-fit,
+    minmax(300px,1fr)
+    );
+
+    gap:2rem;
+
+    padding:2rem;
+
+}
+
+/* ==========================
+   PROJECTS
+========================== */
+
+.projects{
+
+    width:100%;
+
+}
+
+/* ==========================
+   SKILLS
+========================== */
+
+.skills{
+
+    width:100%;
+
+}
+
+/* ==========================
+   PROJECT CARD
+========================== */
+
+.project-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:220px;
+
+    text-align:center;
+
+}
+
+/* ==========================
+   CONTACT
+========================== */
+
+.contact{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================
+   FORM LAYOUT
+========================== */
+
+#contactForm{
+
+    width:100%;
+
+    max-width:600px;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================
+   IMAGE GALLERY GRID
+========================== */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+    auto-fit,
+    minmax(250px,1fr)
+    );
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+.gallery img{
+
+    width:100%;
+
+    border-radius:15px;
+
+}
+
+/* ==========================
+   FLEXBOX COMPONENT
+========================== */
+
+.flex-container{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+/* ==========================
+   CARD CONTAINER
+========================== */
+
+.card-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+    auto-fit,
+    minmax(250px,1fr)
+    );
+
+    gap:25px;
+
+}
+
+/* ==========================
+   MOBILE FIRST
+========================== */
+
+@media(max-width:768px){
+
+    .header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .header__nav{
+
+        flex-direction:column;
+
+        margin-top:20px;
+
+    }
+
+    .hero{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero__image{
+
+        order:-1;
+
+    }
+
+    .portfolio-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* ==========================
+   LARGE SCREEN
+========================== */
+
+@media(min-width:1200px){
+
+    .hero{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+    .portfolio-grid{
+
+        grid-template-columns:
+        repeat(3,1fr);
+
+    }
+
+}

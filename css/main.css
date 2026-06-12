@@ -1,0 +1,412 @@
+/* ==========================
+   CSS VARIABLES
+========================== */
+
+:root{
+
+    --primary-color:#6a0dad;
+    --secondary-color:#4b0082;
+    --accent-color:#bb86fc;
+
+    --background-color:#faf7ff;
+    --card-color:#ffffff;
+
+    --text-color:#222;
+    --text-light:#666;
+
+    --spacing-unit:1rem;
+
+    --border-radius:10px;
+
+    --shadow:
+    0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+.dark-theme{
+
+    --background-color:#121212;
+
+    --card-color:#1f1f1f;
+
+    --text-color:#ffffff;
+
+    --text-light:#cccccc;
+
+}
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--background-color);
+
+    color:var(--text-color);
+
+    line-height:1.7;
+
+    transition:0.3s;
+
+}
+
+/* ==========================
+   IMAGES
+========================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+
+    text-decoration:none;
+
+}
+
+/* ==========================
+   LISTS
+========================== */
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header{
+
+    background:var(--primary-color);
+
+    color:white;
+
+    padding:calc(var(--spacing-unit)*2);
+
+}
+
+.header__logo h1{
+
+    font-size:2rem;
+
+}
+
+.header__nav a{
+
+    color:white;
+
+    margin-left:20px;
+
+    font-weight:500;
+
+    transition:0.3s;
+
+}
+
+.header__nav a:hover{
+
+    color:var(--accent-color);
+
+}
+
+/* ==========================
+   THEME BUTTON
+========================== */
+
+.header__button{
+
+    background:var(--accent-color);
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    cursor:pointer;
+
+    border-radius:var(--border-radius);
+
+    transition:0.3s;
+
+}
+
+.header__button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    padding:80px 30px;
+
+}
+
+.hero__title{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+}
+
+.hero__text{
+
+    color:var(--text-light);
+
+    margin-bottom:30px;
+
+}
+
+.hero__button{
+
+    display:inline-block;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:var(--border-radius);
+
+    transition:0.3s;
+
+}
+
+.hero__button:hover{
+
+    background:var(--secondary-color);
+
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+
+    padding:70px 30px;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================
+   PROJECT CARDS
+========================== */
+
+.project-card{
+
+    background:var(--card-color);
+
+    padding:30px;
+
+    border-radius:var(--border-radius);
+
+    box-shadow:var(--shadow);
+
+    transition:0.3s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* ==========================
+   CONTACT FORM
+========================== */
+
+form{
+
+    max-width:600px;
+
+    margin:auto;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:var(--border-radius);
+
+}
+
+button{
+
+    background:var(--primary-color);
+
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    cursor:pointer;
+
+    border-radius:var(--border-radius);
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:var(--secondary-color);
+
+}
+
+/* ==========================
+   ERROR & SUCCESS
+========================== */
+
+#errorMessage{
+
+    color:red;
+
+    text-align:center;
+
+    margin-top:15px;
+
+}
+
+#successMessage{
+
+    color:green;
+
+    text-align:center;
+
+    margin-top:15px;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+
+    background:var(--primary-color);
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+/* ==========================
+   ADVANCED SELECTORS
+========================== */
+
+.project-card:first-child{
+
+    border-top:5px solid
+    var(--accent-color);
+
+}
+
+.project-card:last-child{
+
+    border-bottom:5px solid
+    var(--secondary-color);
+
+}
+
+.header__nav a::after{
+
+    content:"";
+
+    display:block;
+
+    width:0;
+
+    height:2px;
+
+    background:white;
+
+    transition:0.3s;
+
+}
+
+.header__nav a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================
+   MOBILE FIRST
+========================== */
+
+@media(max-width:768px){
+
+    .hero__title{
+
+        font-size:2rem;
+
+    }
+
+    .header__nav a{
+
+        display:block;
+
+        margin:10px 0;
+
+    }
+
+}

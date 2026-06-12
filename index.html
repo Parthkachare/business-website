@@ -2,90 +2,310 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechSolutions | Home</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Parth Kachare | Advanced Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet"
+          href="css/main.css">
+
+    <link rel="stylesheet"
+          href="css/layout.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">
-            <h1>TechSolutions</h1>
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="header__logo">
+
+            <h1>
+                Parth Kachare
+            </h1>
+
         </div>
 
-        <nav>
-            <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <nav class="header__nav">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#skills">
+                Skills
+            </a>
+
+            <a href="#projects">
+                Projects
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
         </nav>
+
+        <button id="themeButton"
+                class="header__button">
+
+            🌙
+
+        </button>
+
     </header>
 
-    <section class="hero">
+    <!-- Hero Section -->
 
-    <div class="hero-content">
-        <h2>Innovative IT Solutions For Your Business</h2>
+    <section class="hero"
+             id="home">
 
-        <p>
-            We provide professional web development, mobile app development,
-            UI/UX design, and cybersecurity services.
-        </p>
+        <div class="hero__content">
 
-        <a href="services.html" class="btn">
-            Explore Services
-        </a>
-    </div>
+            <h2 class="hero__title">
 
-    <img src="images/hero.png" alt="TechSolutions Hero Image">
+                Hello, I'm Parth 👋
 
-</section>
+            </h2>
 
-    <section class="about-preview">
-        <h2>Who We Are</h2>
+            <p class="hero__text">
 
-        <p>
-            TechSolutions is a technology company dedicated to helping
-            businesses grow through innovative digital solutions.
-        </p>
+                Second Year Computer Science Engineering Student,
+                UI/UX Designer and Web Developer passionate
+                about building modern and responsive websites.
 
-        <a href="about.html" class="btn">
-            Learn More
-        </a>
-    </section>
-
-    <section class="features">
-
-        <div class="feature-card">
-            <h3>Web Development</h3>
-            <p>
-                Responsive and modern websites for businesses.
             </p>
+
+            <a href="#projects"
+               class="hero__button">
+
+                View My Work
+
+            </a>
+
         </div>
 
-        <div class="feature-card">
-            <h3>UI/UX Design</h3>
-            <p>
-                User-friendly and visually attractive interfaces.
-            </p>
-        </div>
+        <div class="hero__image">
 
-        <div class="feature-card">
-            <h3>Cyber Security</h3>
-            <p>
-                Secure and reliable solutions to protect your data.
-            </p>
+            <img src="images/profile.jpeg"
+                 alt="Profile Picture">
+
         </div>
 
     </section>
 
-    <footer>
-        <p>© 2026 TechSolutions. All Rights Reserved.</p>
+    <!-- About -->
+
+    <section class="about"
+             id="about">
+
+        <h2>
+
+            About Me
+
+        </h2>
+
+        <p>
+
+            I am passionate about frontend development,
+            UI/UX design, Flutter development,
+            and Cyber Security.
+
+            I enjoy creating beautiful and user-friendly
+            digital experiences.
+
+        </p>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section class="skills"
+             id="skills">
+
+        <h2>
+
+            My Skills
+
+        </h2>
+
+        <div class="portfolio-grid">
+
+            <div class="project-card">
+                HTML5
+            </div>
+
+            <div class="project-card">
+                CSS3
+            </div>
+
+            <div class="project-card">
+                JavaScript
+            </div>
+
+            <div class="project-card">
+                UI/UX Design
+            </div>
+
+            <div class="project-card">
+                Flutter
+            </div>
+
+            <div class="project-card">
+                Cyber Security
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section class="projects"
+             id="projects">
+
+        <h2>
+
+            My Projects
+
+        </h2>
+
+        <div class="portfolio-grid">
+
+            <div class="project-card">
+
+                <h3>
+                    Healthcare System
+                </h3>
+
+                <p>
+
+                    Full Stack Healthcare
+                    Management System.
+
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>
+                    Weather Monitoring
+                </h3>
+
+                <p>
+
+                    IoT Based Weather
+                    Monitoring Station.
+
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>
+                    Business Website
+                </h3>
+
+                <p>
+
+                    Responsive Multi Page
+                    Business Website.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact"
+             id="contact">
+
+        <h2>
+
+            Contact Me
+
+        </h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Name">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email">
+
+            <textarea id="message"
+                      rows="5"
+                      placeholder="Enter Message"></textarea>
+
+            <button type="submit">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+        <p id="errorMessage">
+
+        </p>
+
+        <p id="successMessage">
+
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 Parth Kachare
+
+        </p>
+
     </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/theme-switcher.js">
+
+    </script>
 
 </body>
 
